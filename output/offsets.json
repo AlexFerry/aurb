@@ -1,5 +1,5 @@
 {
-    "ClientVersion": "version-2c6fd5e09aaf4cfa",
+    "ClientVersion": "version-a6be0dc9d0dd480e",
     "AirProperties": {
         "AirDensity": "0x18",
         "GlobalWind": "0x3c"
@@ -7,7 +7,7 @@
     "AnimationTrack": {
         "Animation": "0xa0",
         "Animator": "0xf8",
-        "IsPlaying": "0xa40",
+        "IsPlaying": "0xa48",
         "Looped": "0xcd",
         "Speed": "0xbc",
         "TimePosition": "0xc0"
@@ -33,7 +33,7 @@
         "Massless": "0x122",
         "Primitive": "0x178",
         "Reflectance": "0xf4",
-        "Shape": "0x1a0",
+        "Shape": "0x1c0",
         "Transparency": "0x118"
     },
     "Beam": {
@@ -73,8 +73,8 @@
         "CameraType": "0x120",
         "FieldOfView": "0x128",
         "ImagePlaneDepth": "0x2d4",
-        "Position": "0xe4",
-        "Rotation": "0xc0",
+        "Position": "0x0",
+        "Rotation": "0x0",
         "Viewport": "0x284",
         "ViewportSize": "0x2c4"
     },
@@ -103,13 +103,13 @@
         "TonemapperPreset": "0xa0"
     },
     "DataModel": {
-        "CreatorId": "0x190",
-        "GameId": "0x198",
+        "CreatorId": "0x0",
+        "GameId": "0x0",
         "GameLoaded": "0x5b8",
         "JobId": "0x108",
-        "PlaceId": "0x1a0",
+        "PlaceId": "0x0",
         "PlaceVersion": "0x1bc",
-        "PrimitiveCount": "0x430",
+        "PrimitiveCount": "0x1a5",
         "ScriptContext": "0x440",
         "ServerIP": "0x5a0",
         "ToRenderView1": "0x1d8",
@@ -138,7 +138,7 @@
         "Responsiveness": "0x288"
     },
     "FakeDataModel": {
-        "Pointer": "0x8e16368",
+        "Pointer": "0x8f64f10",
         "RealDataModel": "0x1f8"
     },
     "FileMeshData": {
@@ -163,11 +163,11 @@
         "Position": "0x2a8",
         "RichText": "0x7c8",
         "Rotation": "0xd0",
-        "ScreenGui_Enabled": "0x40d",
+        "ScreenGui_Enabled": "0x0",
         "Size": "0x2c8",
         "Text": "0xa30",
         "TextColor3": "0xae0",
-        "Visible": "0x730",
+        "Visible": "0x72d",
         "ZIndex": "0x33c"
     },
     "HandleAdornment": {
@@ -186,7 +186,7 @@
         "Health": "0x184",
         "HealthDisplayDistance": "0x17c",
         "HealthDisplayType": "0x180",
-        "HipHeight": "0x188",
+        "HipHeight": "0x0",
         "HumanoidRootPart": "0x460",
         "HumanoidState": "0x8a8",
         "HumanoidStateID": "0x20",
@@ -202,7 +202,7 @@
         "NameDisplayDistance": "0x1a8",
         "NameOcclusion": "0x1ac",
         "PlatformStand": "0x1d5",
-        "PlatformStatePointer": "0x349ff740",
+        "PlatformStatePointer": "0x14533549",
         "RequiresNeck": "0x1d6",
         "RigType": "0x1b8",
         "SeatPart": "0xf0",
@@ -295,9 +295,9 @@
         "LRUHolder": "0xc0"
     },
     "MeshPart": {
-        "MeshId": "0x2f8",
-        "MeshSize": "0x210",
-        "Texture": "0x328"
+        "MeshId": "0x310",
+        "MeshSize": "0x208",
+        "Texture": "0x340"
     },
     "Misc": {
         "Adornee": "0xd8",
@@ -306,8 +306,8 @@
         "Value": "0xa0"
     },
     "Model": {
-        "PrimaryPart": "0x240",
-        "Scale": "0x12c"
+        "PrimaryPart": "0x248",
+        "Scale": "0x134"
     },
     "ModuleScript": {
         "ByteCode": "0x0",
@@ -322,36 +322,36 @@
         "SensitivityPointer": "0x0"
     },
     "ParticleEmitter": {
-        "Acceleration": "0x1c8",
-        "Brightness": "0x204",
-        "Drag": "0x208",
-        "Lifetime": "0x1dc",
-        "LightEmission": "0x220",
-        "LightInfluence": "0x224",
-        "Rate": "0x230",
-        "RotSpeed": "0x1e4",
-        "Rotation": "0x1ec",
-        "Speed": "0x1f4",
-        "SpreadAngle": "0x1fc",
-        "Texture": "0x1a8",
-        "TimeScale": "0x244",
-        "VelocityInheritance": "0x248",
-        "ZOffset": "0x24c"
+        "Acceleration": "0x4e8",
+        "Brightness": "0x544",
+        "Drag": "0x548",
+        "Lifetime": "0x50c",
+        "LightEmission": "0x560",
+        "LightInfluence": "0x564",
+        "Rate": "0x570",
+        "RotSpeed": "0x514",
+        "Rotation": "0x51c",
+        "Speed": "0x524",
+        "SpreadAngle": "0x52c",
+        "Texture": "0x498",
+        "TimeScale": "0x584",
+        "VelocityInheritance": "0x588",
+        "ZOffset": "0x58c"
     },
     "Player": {
-        "AccountAge": "0x364",
-        "CameraMode": "0x378",
+        "AccountAge": "0x384",
+        "CameraMode": "0x398",
         "DisplayName": "0x120",
-        "HealthDisplayDistance": "0x3a0",
+        "HealthDisplayDistance": "0x3c0",
         "LocalPlayer": "0x118",
-        "LocaleId": "0x100",
-        "MaxZoomDistance": "0x370",
-        "MinZoomDistance": "0x374",
-        "ModelInstance": "0x2a0",
-        "Mouse": "0x1278",
-        "NameDisplayDistance": "0x3b0",
-        "Team": "0x2e0",
-        "TeamColor": "0x3b8",
+        "LocaleId": "0x0",
+        "MaxZoomDistance": "0x390",
+        "MinZoomDistance": "0x394",
+        "ModelInstance": "0x2c0",
+        "Mouse": "0x1330",
+        "NameDisplayDistance": "0x3d0",
+        "Team": "0x300",
+        "TeamColor": "0x3d8",
         "UserId": "0xb8"
     },
     "PlayerConfigurer": {
@@ -400,8 +400,8 @@
         "VisualEngine": "0x0"
     },
     "RunService": {
-        "HeartbeatFPS": "0xbe",
-        "HeartbeatTask": "0x28e38"
+        "HeartbeatFPS": "0xdc",
+        "HeartbeatTask": "0x1f8"
     },
     "Script": {
         "ByteCode": "0x0",
@@ -439,7 +439,7 @@
         "Volume": "0x110"
     },
     "SpawnLocation": {
-        "AllowTeamChangeOnTouch": "0x1d8",
+        "AllowTeamChangeOnTouch": "0x3d",
         "Enabled": "0x1d9",
         "ForcefieldDuration": "0x1d0",
         "Neutral": "0x1da",
@@ -450,7 +450,7 @@
         "Scale": "0xac"
     },
     "StatsItem": {
-        "Value": "0xb93d"
+        "Value": "0x98"
     },
     "SunRaysEffect": {
         "Enabled": "0x98",
@@ -472,15 +472,15 @@
         "JobEnd": "0xd0",
         "JobName": "0x18",
         "JobStart": "0xc8",
-        "MaxFPS": "0xb0",
-        "Pointer": "0x8da5d98"
+        "MaxFPS": "0x1000",
+        "Pointer": "0x8f17a58"
     },
     "Team": {
         "BrickColor": "0xa0"
     },
     "Terrain": {
         "GrassLength": "0x1d8",
-        "MaterialColors": "0x4a0",
+        "MaterialColors": "0x4a8",
         "WaterColor": "0x1c8",
         "WaterReflectance": "0x1e0",
         "WaterTransparency": "0x1e4",
@@ -492,16 +492,16 @@
         "Texture_Texture": "0x1c8"
     },
     "Tool": {
-        "CanBeDropped": "0x4a0",
-        "Enabled": "0x4a1",
-        "Grip": "0x494",
-        "ManualActivationOnly": "0x4a2",
-        "RequiresHandle": "0x4a3",
-        "TextureId": "0x348",
-        "Tooltip": "0x450"
+        "CanBeDropped": "0x4a8",
+        "Enabled": "0x4a9",
+        "Grip": "0x49c",
+        "ManualActivationOnly": "0x4aa",
+        "RequiresHandle": "0x95",
+        "TextureId": "0x350",
+        "Tooltip": "0x458"
     },
     "UnionOperation": {
-        "AssetId": "0x2f8"
+        "AssetId": "0x310"
     },
     "UserInputService": {
         "WindowInputState": "0x288"
@@ -516,7 +516,7 @@
     "VisualEngine": {
         "Dimensions": "0xb10",
         "FakeDataModel": "0xaf0",
-        "Pointer": "0x8896b98",
+        "Pointer": "0x8a07518",
         "RenderView": "0xc50",
         "ViewMatrix": "0x1b0"
     },
@@ -529,16 +529,16 @@
         "CurrentTextBox": "0x48"
     },
     "Workspace": {
-        "CurrentCamera": "0x4a0",
-        "DistributedGameTime": "0x4c0",
-        "ReadOnlyGravity": "0x9c8",
-        "World": "0x3f8"
+        "CurrentCamera": "0x4a8",
+        "DistributedGameTime": "0x4c8",
+        "ReadOnlyGravity": "0x9f8",
+        "World": "0x408"
     },
     "World": {
-        "AirProperties": "0x230",
-        "FallenPartsDestroyHeight": "0x20c",
-        "Gravity": "0x218",
-        "Primitives": "0x2a0",
-        "worldStepsPerSec": "0x868"
+        "AirProperties": "0x228",
+        "FallenPartsDestroyHeight": "0x204",
+        "Gravity": "0x210",
+        "Primitives": "0x298",
+        "worldStepsPerSec": "0x870"
     }
 }
